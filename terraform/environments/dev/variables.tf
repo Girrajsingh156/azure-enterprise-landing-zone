@@ -1,0 +1,9 @@
+variable "environment" { type = string }
+variable "location" { type = string }
+variable "resource_group_name" { type = string }
+variable "create_hub" { type = bool }
+variable "hub_address_space" { type = string }
+variable "spoke_address_space" { type = string }
+variable "spoke_subnets" { type = map(string) }
+variable "key_vault_name" { type = string }
+variable "tags" { type = map(string) }

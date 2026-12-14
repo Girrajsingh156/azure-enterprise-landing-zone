@@ -1,0 +1,17 @@
+environment         = "dev"
+location            = "centralindia"
+resource_group_name = "rg-lz-dev-core"
+create_hub          = true
+hub_address_space   = "10.0.0.0/16"
+spoke_address_space = "10.10.0.0/16"
+spoke_subnets = {
+  snet-app  = "10.10.1.0/24"
+  snet-data = "10.10.2.0/24"
+}
+key_vault_name = "kv-lz-dev-core-001"
+tags = {
+  Environment = "dev"
+  Owner       = "girraj-singh"
+  CostCenter  = "CC-DEV-101"
+  ManagedBy   = "Terraform"
+}

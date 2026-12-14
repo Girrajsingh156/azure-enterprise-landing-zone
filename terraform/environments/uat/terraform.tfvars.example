@@ -1,0 +1,17 @@
+environment         = "uat"
+location            = "centralindia"
+resource_group_name = "rg-lz-uat-core"
+create_hub          = false
+hub_address_space   = "10.0.0.0/16"
+spoke_address_space = "10.20.0.0/16"
+spoke_subnets = {
+  snet-app  = "10.20.1.0/24"
+  snet-data = "10.20.2.0/24"
+}
+key_vault_name = "kv-lz-uat-core-001"
+tags = {
+  Environment = "uat"
+  Owner       = "girraj-singh"
+  CostCenter  = "CC-UAT-201"
+  ManagedBy   = "Terraform"
+}
